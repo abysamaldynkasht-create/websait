@@ -270,10 +270,7 @@ const Founder = () => (
           <span className="text-accent text-xs uppercase tracking-[4px] mb-4 block">المؤسس</span>
           <h2 className="text-5xl font-light mb-8">عكاشه <span className="text-accent italic font-serif">Akasha</span></h2>
           <div className="space-y-6 mb-10">
-            <div className="flex items-center gap-4 justify-end">
-              <span className="text-text-main font-bold">18 سنة</span>
-              <span className="text-text-dim">:العمر</span>
-            </div>
+           
             <div className="flex items-center gap-4 justify-end">
               <span className="text-text-main font-bold">السودان 🇸🇩 / سلطنة عمان 🇴🇲</span>
               <span className="text-text-dim">:المنشأ والإقامة</span>
