@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Tajawal", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-bg: #080808;
+  --color-card: #121212;
+  --color-accent: #C5A059;
+  --color-text-main: #FFFFFF;
+  --color-text-dim: #999999;
+  --color-border-dim: rgba(255, 255, 255, 0.1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased bg-bg text-text-main;
+  }
+}
+
+@layer components {
+  .accent-line {
+    @apply h-px bg-accent w-16 mb-6;
+  }
+  
+  .nav-link {
+    @apply text-[13px] uppercase tracking-[2px] text-text-dim hover:text-accent transition-colors cursor-pointer;
+  }
+  
+  .tech-tag {
+    @apply bg-white/5 px-4 py-1.5 rounded-full text-[13px] border border-border-dim text-text-main;
+  }
+}
